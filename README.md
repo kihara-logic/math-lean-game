@@ -39,6 +39,12 @@
 
 進み具合は，遊んでいるブラウザの中に保存されます．「この端末について」から消せます．
 
+## さらに学ぶには
+
+このゲームは Lean の書き方を教えるものではありません．Lean で実際に証明を書いてみたくなったら，次の教科書が入口になります．
+
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/)：Lean と Mathlib で数学の証明を書く教科書です．実験 1 の題材（像，和集合，部分集合）は，この教科書の「Sets and Functions」の章でも扱われています．
+
 ## クレジット
 
 制作：木原貴行 and Claude Opus 5.5（Anthropic の AI）
@@ -72,6 +78,8 @@ One day, an AI reports: "I proved in Lean that there are infinitely many primes.
 - Claims about Lean on social media to sort out, a story told through the lab chat and interludes, Japanese and English, and support for reduced motion.
 - The Lean code and output shown in the game are based on examples checked with Lean 4.37.0-rc1 and Mathlib (November 2026). Lean itself does not run while you play.
 - Just open the page in a browser. Progress is saved in your browser. Fonts and math rendering are loaded from the internet.
+
+Further reading: this game does not teach you to write Lean. If you want to start writing proofs in Lean, J. Avigad and P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/), is a good place to begin; the topics of Experiment 1 (images, unions and subsets) are also covered in its chapter "Sets and Functions."
 
 Created by: Takayuki Kihara and Claude Opus 5.5 (an AI by Anthropic). Fonts: BIZ UDPGothic, BIZ UDPMincho, JetBrains Mono, STIX Two Text and Source Sans 3 (SIL OFL 1.1, via Google Fonts). Math rendering: MathJax 3.2.2 (Apache License 2.0, via jsDelivr). The lab, the characters and the social media posts in the story are fictional.
 
