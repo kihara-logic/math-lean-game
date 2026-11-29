@@ -1,0 +1,63 @@
+No goals: Records of a Lean Lab (No goals: ある Lean 実験室の記録)
+Copyright (c) 2026 Takayuki Kihara
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0).
+
+"This work" means the whole contents of this repository, in both the
+Japanese and the English versions:
+  - the game in index.html: its HTML, CSS and JavaScript code, the
+    interactive figures and the data describing the stages, cards and
+    checks;
+  - all the texts of the game: the story, the lab chat and the dialogue
+    of the characters, the interludes, the reveal and the ending, the
+    social media posts and threads, the claim cards and their
+    explanations, the math notes and the advanced notes, and the stage
+    explanations, hints and feedback texts;
+  - README.md and the image og.png.
+
+To view a copy of this license, visit
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+The full legal code is available at
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+In short (this summary is not a substitute for the license):
+  - Attribution: give appropriate credit ("No goals: Records of a Lean
+    Lab" by Takayuki Kihara), provide a link to the license, and indicate
+    if changes were made.
+  - NonCommercial: you may not use this work for commercial purposes.
+  - ShareAlike: if you remix, transform, or build upon this work, you
+    must distribute your contributions under the same license.
+
+
+==========================================================================
+Third-party components (not covered by this license)
+==========================================================================
+
+  - MathJax 3.2.2 (Apache License 2.0), loaded from jsDelivr at run time.
+  - Fonts: BIZ UDPGothic, BIZ UDPMincho, JetBrains Mono, STIX Two Text,
+    and for the English version Source Sans 3 (SIL Open Font License
+    1.1), loaded from Google Fonts at run time.
+  - Lean 4 and Mathlib (Apache License 2.0) are not included; the game
+    shows short excerpts of Lean code and output checked with them.
+  - Works cited in the math notes remain under the copyright of their
+    respective authors and publishers.
+
+Their own licenses apply to them.
+
+
+==========================================================================
+日本語の要約（参考．法的な効力は上の英語の本文にあります）
+==========================================================================
+
+  - このリポジトリの内容（index.html のゲームのコード，触れる図，
+    ステージや札のデータと，物語，チャットと幕間の台詞，SNS の投稿と
+    主張カード，数学ノートと発展ノート，各ステージの説明などの文章．
+    日本語版・英語版の両方．README.md と og.png を含む）は，
+    すべて CC BY-NC-SA 4.0 です．
+  - 作者名（木原貴行「No goals: ある Lean 実験室の記録」）と
+    ライセンスを表示し，非営利で，改変したものも同じライセンスで
+    公開する限り，改変・再配布できます．
+  - MathJax と書体は，それぞれ元のライセンス（Apache 2.0，
+    SIL OFL 1.1）に従います．
