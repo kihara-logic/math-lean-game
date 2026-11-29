@@ -1,5 +1,6 @@
 <!doctype html>
 <meta charset="utf-8">
+<title>No goals: ある Lean 実験室の記録</title>
 <meta name="description" content="Lean による数学の形式化の研究の流れを，小さな研究室の新しいメンバーとして疑似体験するブラウザゲーム．AI の「Lean で証明しました」という報告を，信じてよいか確かめる．日本語と英語．">
 <meta property="og:type" content="website">
 <meta property="og:title" content="No goals: ある Lean 実験室の記録">
@@ -16,10 +17,11 @@
   if (!lang) { try { var s = localStorage.getItem(K); if (s === 'ja' || s === 'en') lang = s; } catch (e) {} }
   if (!lang) {
     var ls = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
-    for (var i = 0; i < ls.length && !lang; i++) { var l = String(ls[i]).toLowerCase(); if (l.indexOf('ja') === 0) lang = 'ja'; else if (l.indexOf('en') === 0) lang = 'en'; }
+    for (var i = 0; i < ls.length && !lang; i++) { if (String(ls[i]).toLowerCase().indexOf('ja') === 0) lang = 'ja'; }
     if (!lang) lang = 'en';
   }
   window.ML_BUNDLE = { lang: lang, key: K };
+  var T = document.getElementsByTagName('title'); while (T.length) T[0].parentNode.removeChild(T[0]);
   document.write(D[lang]);
 })();
 </script>
