@@ -41,9 +41,23 @@
 
 ## さらに学ぶには
 
-このゲームは Lean の書き方を教えるものではありません．Lean で実際に証明を書いてみたくなったら，次の教科書が入口になります．
+このゲームは Lean の書き方を教えるものではありません．Lean で実際に証明を書いてみたくなったら，次の教科書や教材が入口になります．
 
+- 井上亜星『ゼロから始めるLean言語入門――手を動かして学ぶ形式数学ライブラリ開発』（ラムダノート，2025）：日本語の入門書です．自然数と整数を自分で定義し，その性質を Lean で証明しながら，環境の用意から Mathlib の使い方まで学べます．
+- 梅崎直也（ZEN 大学）[『はじめての Lean』](https://unaoya.github.io/lean-intro/)：Web で読める日本語の教材です．証明が検査される仕組みを，型と項の基本から順に学べます．
 - J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/)：Lean と Mathlib で数学の証明を書く教科書です．実験 1 の題材（像，和集合，部分集合）は，この教科書の「Sets and Functions」の章でも扱われています．
+
+## 謝辞
+
+- このゲームは，Lean と Mathlib を作り育ててきた多くの方の仕事の上にできています．ステージで使う定理の多くは，Lean と Mathlib にあるものです．
+- このゲームを作るきっかけには，井上亜星の教科書『ゼロから始めるLean言語入門』（ラムダノート，2025）や，自然数の理論を Lean で一から作っていくゲーム [*Natural Number Game*](https://adam.math.hhu.de/#/g/leanprover-community/NNG4)（K. Buzzard，J. Eugster ほか）などがありました．
+- Lean が証明をどう確かめ，その結果をどう確かめ直せるかの説明は，Lean の公式文書 [*The Lean Language Reference*](https://lean-lang.org/doc/reference/latest/)（とくに ["Validating a Lean Proof"](https://lean-lang.org/doc/reference/latest/ValidatingProofs/)）と，J. Avigad，L. de Moura，S. Kong，S. Ullrich ほかの [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/) に多くを負っています．
+- 「Lean で確かめた」という報告の読み方は，はじめ，K. Buzzard の ["…and the proof is checked in Lean"](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)（2026 年 11 月 12 日）の四つの問いをもとに組み立てました．
+- 証明を機械で確かめる道具の歴史（7-6）は，J. Harrison，J. Urban，F. Wiedijk の ["History of Interactive Theorem Proving"](https://doi.org/10.1016/B978-0-444-51624-4.50004-6)（2014）をもとにしています．
+- 会話と通知で物語を進める演出は，*Orwell*，*Papers, Please*，*Lifeline*，*SIMULACRA 2* の開発者による解説と，開発者への取材記事から学びました．
+- 画面の見せ方と数学ノートの書き方は，同じ作者の [*Proof Dungeon*](https://kihara-logic.github.io/proof-dungeon/) を引き継いでいます．
+
+文献の書誌とステージごとの出典は，ゲームの中の「資料室」の「謝辞と主な参考文献」に，数学ノートの文献は各ノートの終わりに載せています．文章の多くは AI（Claude）が書いたため，学習した文章から受けた影響を，すべて出典としてたどることはできません．出典の漏れに気づかれた方は，[Issues](https://github.com/kihara-logic/math-lean-game/issues) でお知らせください．
 
 ## クレジット
 
@@ -80,6 +94,8 @@ One day, an AI reports: "I proved in Lean that there are infinitely many primes.
 - Just open the page in a browser. Progress is saved in your browser. Fonts and math rendering are loaded from the internet.
 
 Further reading: this game does not teach you to write Lean. If you want to start writing proofs in Lean, J. Avigad and P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/), is a good place to begin; the topics of Experiment 1 (images, unions and subsets) are also covered in its chapter "Sets and Functions."
+
+Acknowledgments: this game rests on the work of the many people who have built and maintained Lean and Mathlib. What prompted the game included A. Inoue's textbook *Zero kara hajimeru Lean gengo nyūmon* (An introduction to the Lean language from scratch, in Japanese; Lambda Note, 2025) and the [*Natural Number Game*](https://adam.math.hhu.de/#/g/leanprover-community/NNG4) by K. Buzzard, J. Eugster, and others. The explanations of how Lean checks a proof owe much to [*The Lean Language Reference*](https://lean-lang.org/doc/reference/latest/) (especially ["Validating a Lean Proof"](https://lean-lang.org/doc/reference/latest/ValidatingProofs/)) and to [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/) by J. Avigad, L. de Moura, S. Kong, S. Ullrich, and others. Our account of how to read a report that something "was checked in Lean" was first built around the four questions in K. Buzzard's ["…and the proof is checked in Lean"](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/) (November 12, 2026). The history of proof-checking tools (7-6) is based on J. Harrison, J. Urban, and F. Wiedijk, ["History of Interactive Theorem Proving"](https://doi.org/10.1016/B978-0-444-51624-4.50004-6) (2014). The storytelling through chats and notifications draws on developers' accounts of, and interviews about, *Orwell*, *Papers, Please*, *Lifeline*, and *SIMULACRA 2*. The way things are shown on screen and the style of the math notes carry over from [*Proof Dungeon*](https://kihara-logic.github.io/proof-dungeon/) by the same author. Bibliographic details and per-stage sources are in the game's Library, under "Acknowledgments and main references." Much of the text was written by an AI (Claude), so not every influence can be traced to a source; if you notice a missing one, please open an [issue](https://github.com/kihara-logic/math-lean-game/issues).
 
 Created by: Takayuki Kihara and Claude Opus 5.5 (an AI by Anthropic). Fonts: BIZ UDPGothic, BIZ UDPMincho, JetBrains Mono, STIX Two Text and Source Sans 3 (SIL OFL 1.1, via Google Fonts). Math rendering: MathJax 3.2.2 (Apache License 2.0, via jsDelivr). The lab, the characters and the social media posts in the story are fictional.
 
